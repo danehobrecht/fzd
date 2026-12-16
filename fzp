@@ -1,0 +1,9 @@
+#!/bin/bash
+
+# "Fuzzy Program"
+
+PROGRAM=$(compgen -c | fzf --prompt="Select a program to launch: ")
+if [ -n "$PROGRAM" ]; then
+	$PROGRAM &
+	wait
+fi

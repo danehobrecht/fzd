@@ -9,7 +9,7 @@ url="https://github.com/danehobrecht/fzd"
 license=('GPL')
 depends=("fzf" "xdg-utils")
 source=("https://github.com/danehobrecht/fzd/archive/refs/tags/${pkgver}.tar.gz")
-sha256sums=('')
+sha256sums=('368ddfdcba00e38bcf10ac581c47c585bd12ea1f85fb978e895a695cf6f75886')
 
 package() {
 	mkdir -p "${pkgdir}/usr/bin"
